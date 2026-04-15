@@ -1,0 +1,34 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Local editor/tooling state
+.codex
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Logs and generated output
+*.log
+*.mid
+*.midi
+
+# Large local audio assets. Keep SoundFonts installed system-wide or document
+# committed fixtures explicitly if the project grows test assets later.
+*.sf2
+*.sf3
